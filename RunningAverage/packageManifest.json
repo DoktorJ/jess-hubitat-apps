@@ -1,0 +1,21 @@
+{
+  "packageName": "Running Average",
+  "author": "Jessica Jones",
+  "gitHubUrl": "https://github.com/doktorj",
+  "payPalUrl": "https://www.paypal.com/qrcodes/p2pqrc/22PYVA5LEARK6",
+  "version": "1.0.0",
+  "minimumHEVersion": "2.2.0",
+  "dateReleased": "2026-05-04",
+  "apps": [
+    {
+      "id": "41f9d434-2f7c-461e-a868-0a86d127320b",
+      "name": "Running Average",
+      "namespace": "@jess",
+      "location": "https://raw.githubusercontent.com/DoktorJ/jess-hubitat-apps/refs/heads/main/RunningAverage/runningAverage.groovy",
+      "required": true,
+      "oauth": false,
+      "primary": false,
+      "tags": [ "Tools & Utilities" ]
+    }
+  ]
+}
