@@ -1,0 +1,17 @@
+{
+  "author": "Jessica Jones",
+  "gitHubUrl": "https://github.com/doktorj/jess-hubitat-apps",
+  "payPalUrl": "https://www.paypal.com/qrcodes/p2pqrc/22PYVA5LEARK6",
+  "packages": [
+    {
+      "id": "625f2c54-3c38-4b50-aaa4-e38749ddfff9",
+      "name": "Running Average",
+      "category": "Utility",
+      "location": "https://raw.githubusercontent.com/DoktorJ/jess-hubitat-apps/refs/heads/main/RunningAverage/packageManifest.json",
+      "description": "A simple app that calculates a running average based on a stringified list of values.",
+      "tags": [
+        "Tools & Utilities"
+      ]
+    }
+  ]
+}
